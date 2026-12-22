@@ -10,7 +10,7 @@
   "moves": {
     "bronze": ["Double Kick", "Tackle", "Tail Whip"],
     "silver": ["Confuse Ray", "Haze", "Hex", "Stomp"],
-    "gold": ["Agility", "Disable", "Double Edge", "Nasty Plot", "Shadow Ball", "Take Down", "Thrash"],
+    "gold": ["Agility", "Disable", "Double-Edge", "Nasty Plot", "Shadow Ball", "Take Down", "Thrash"],
     "platinum": ["Calm Mind", "Dark Pulse", "Uproar"],
     "diamond": []
   }

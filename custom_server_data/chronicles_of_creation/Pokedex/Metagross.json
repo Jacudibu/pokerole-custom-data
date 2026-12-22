@@ -11,7 +11,7 @@
     "bronze": ["Confusion", "Metal Claw", "Take Down"],
     "silver": ["Agility", "Bullet Punch", "Magnet Rise", "Miracle Eye", "Pursuit", "Scary Face", "Zen Headbutt"],
     "gold": ["Hammer Arm", "Hyper Beam", "Iron Defense", "Iron Head", "Meteor Mash", "Psychic"],
-    "platinum": ["Block", "Headbutt", "Ice Punch", "Self Destruct", "Telekinesis", "Thunder Punch"],
+    "platinum": ["Block", "Headbutt", "Ice Punch", "Self-Destruct", "Telekinesis", "Thunder Punch"],
     "diamond": []
   }
 }

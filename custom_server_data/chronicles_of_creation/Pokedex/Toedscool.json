@@ -8,9 +8,9 @@
   "special": "2/4",
   "insight": "3/6",
   "moves": {
-    "bronze": ["Absorb", "Mud Slap", "Poison Poison Powder", "Stun Spore", "Wrap"],
+    "bronze": ["Absorb", "Mud Slap", "Poison Powder", "Stun Spore", "Wrap"],
     "silver": ["Hex", "Mega Drain", "Mud Shot", "Screech", "Seed Bomb", "Spore", "Supersonic", "Tackle"],
-    "gold": ["Earth Power", "Giga Drain", "Grwoth", "Power Whip"],
+    "gold": ["Earth Power", "Giga Drain", "Growth", "Power Whip"],
     "platinum": ["Leech Seed", "Rage Powder", "Toxic"],
     "diamond": []
   }

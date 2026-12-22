@@ -10,7 +10,7 @@
   "moves": {
     "bronze": ["Body Slam", "Curse", "Harden", "Powder Snow", "Rapid Spin", "Tackle", "Wide Guard"],
     "silver": ["Avalanche", "Bite", "Ice Fang", "Icy Wind", "Iron Defense", "Protect", "Recover"],
-    "gold": ["Blizzard", "Crunch", "Double Edge", "Icicle Crash", "Take Down"],
+    "gold": ["Blizzard", "Crunch", "Double-Edge", "Icicle Crash", "Take Down"],
     "platinum": ["Block", "Endure", "Iron Head", "Mirror Coat", "Superpower", "Water Pulse"],
     "diamond": []
   }

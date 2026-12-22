@@ -8,7 +8,7 @@
   "special": "2/4",
   "insight": "2/4",
   "moves": {
-    "bronze": ["Bug Bite", "Protect", "Self Destruct", "Tackle"],
+    "bronze": ["Bug Bite", "Protect", "Self-Destruct", "Tackle"],
     "silver": ["Autotomize", "Bide", "Iron Defense", "Mirror Shot", "Natural Gift", "Payback", "Rapid Spin", "Spikes", "Take Down", "Toxic Spikes", "Zap Cannon"],
     "gold": ["Double-Edge", "Explosion", "Gyro Ball", "Heavy Slam", "Magnet Rise"],
     "platinum": ["Endure", "Pin Missile", "Power Trick", "Secret Power", "Stealth Rock"],

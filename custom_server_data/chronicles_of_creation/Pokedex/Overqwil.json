@@ -11,7 +11,7 @@
     "bronze": ["Bite", "Harden", "Poison Sting", "Supersonic", "Tackle", "Water Gun"],
     "silver": ["Barb Barrage", "Brine", "Bubble", "Fell Stinger", "Minimize", "Pin Missile", "Revenge", "Rollout", "Spikes", "Take Down", "Toxic Spikes"],
     "gold": ["Acupressure", "Crunch", "Destiny Bond", "Hydro Pump", "Poison Jab", "Spit Up", "Stockpile", "Toxic"],
-    "platinum": ["Acid Spray", "Aqua Jet", "Aqua Tail", "Self Destruct", "Swords Dance"],
+    "platinum": ["Acid Spray", "Aqua Jet", "Aqua Tail", "Self-Destruct", "Swords Dance"],
     "diamond": []
   }
 }

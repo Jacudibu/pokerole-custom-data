@@ -11,7 +11,7 @@
     "bronze": ["Bind", "Curse", "Harden", "Mud Sport", "Rock Throw", "Tackle"],
     "silver": ["Dig", "Dragon Breath", "Rage", "Rock Polish", "Rock Slide", "Rock Tomb", "Sand Tomb", "Screech", "Slam", "Smack Down", "Stealth Rock"],
     "gold": ["Double-Edge", "Iron Tail", "Sandstorm", "Stone Edge"],
-    "platinum": ["Ancient Power", "Endure", "Self Destruct"],
+    "platinum": ["Ancient Power", "Endure", "Self-Destruct"],
     "diamond": []
   }
 }

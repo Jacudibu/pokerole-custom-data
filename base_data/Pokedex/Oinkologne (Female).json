@@ -11,7 +11,7 @@
   "moves": {
     "bronze": ["Tackle", "Tail Whip", "Disarming Voice", "Echoed Voice"],
     "silver": ["Mud Shot", "Covet", "Dig", "Headbutt", "Yawn", "Take Down"],
-    "gold": ["Work Up", "Yawn", "Double Edge", "Earth Power", "Belch"],
+    "gold": ["Work Up", "Yawn", "Double-Edge", "Earth Power", "Belch"],
     "platinum": ["Stockpile", "Spit Up", "Swallow"],
     "diamond": []
   }

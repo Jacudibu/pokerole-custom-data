@@ -10,7 +10,7 @@
   "moves": {
     "bronze": ["Eruption", "Double-Edge", "Gyro Ball", "Tackle", "Leer", "Smokescreen", "Ember", "Infernal Parade"],
     "silver": ["Quick Attack", "Flame Wheel", "Defense Curl", "Swift", "Flame Charge"],
-    "gold": ["Lave Plume", "Flamethrower", "Inferno", "Rollout", "Overheat"],
+    "gold": ["Lava Plume", "Flamethrower", "Inferno", "Rollout", "Overheat"],
     "platinum": ["Curse", "Extrasensory", "Howl"],
     "diamond": []
   }

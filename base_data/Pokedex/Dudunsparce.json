@@ -8,7 +8,7 @@
   "special": "2/5",
   "insight": "2/5",
   "moves": {
-    "bronze": ["Defense Curl", "Flail", "Mud-Slap", "Rollout"],
+    "bronze": ["Defense Curl", "Flail", "Mud Slap", "Rollout"],
     "silver": ["Glare", "Screech", "Ancient Power", "Drill Run", "Yawn", "Hyper Drill", "Roost"],
     "gold": ["Dragon Rush", "Coil", "Double-Edge", "Endeavor", "Hurricane", "Boomburst"],
     "platinum": ["Bite", "Aqua Tail", "Last Resort"],

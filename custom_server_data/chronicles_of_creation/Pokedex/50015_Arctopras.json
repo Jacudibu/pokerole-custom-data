@@ -19,10 +19,10 @@
   "moves": {
     "bronze": ["Icy Wind", "Powder Snow", "Water Gun", "Snowscape"],
     "silver": ["Ancient Power", "Aurora Veil", "Snarl", "Aqua Jet", "Headbutt"],
-    "gold": ["Blizzard", "Brine", "Freeze Dry", "Earth Power"],
+    "gold": ["Blizzard", "Brine", "Freeze-Dry", "Earth Power"],
     "platinum": ["Hydro Pump", "Frost Breath", "Hail"],
     "diamond": [],
-    "tm": ["Avalance", "Body Slam", "Crunch", "Dive", "Ice Beam", "Ice Fang", "Icicle Spear", "Iron Defense", "Iron Head", "Liquidation", "Psychic Fangs", "Rain Dance", "Rock Blast", "Rock Slide", "Rock Tomb", "Round", "Stone Edge", "Surf", "Whirlpool", "Zen Headbutt"],
+    "tm": ["Avalanche", "Body Slam", "Crunch", "Dive", "Ice Beam", "Ice Fang", "Icicle Spear", "Iron Defense", "Iron Head", "Liquidation", "Psychic Fangs", "Rain Dance", "Rock Blast", "Rock Slide", "Rock Tomb", "Round", "Stone Edge", "Surf", "Whirlpool", "Zen Headbutt"],
     "egg": ["Boomburst", "Curse", "Hyper Voice", "Meteor Beam", "Muddy Water", "Perish Song", "Scald", "Sing"],
     "tutor": []
   }

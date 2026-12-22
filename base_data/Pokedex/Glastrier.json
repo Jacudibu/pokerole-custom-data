@@ -10,7 +10,7 @@
   "moves": {
     "bronze": ["Double Kick", "Tackle", "Tail Whip"],
     "silver": ["Avalanche", "Mist", "Stomp", "Torment"],
-    "gold": ["Double Edge", "Icicle Crash", "Iron Defense", "Swords Dance", "Take Down", "Taunt", "Thrash"],
+    "gold": ["Double-Edge", "Icicle Crash", "Iron Defense", "Swords Dance", "Take Down", "Taunt", "Thrash"],
     "platinum": ["Body Press", "High Horsepower", "Outrage"],
     "diamond": []
   }

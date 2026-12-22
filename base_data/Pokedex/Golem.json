@@ -9,7 +9,7 @@
   "insight": "2/4",
   "moves": {
     "bronze": ["Defense Curl", "Mud Sport", "Rock Polish", "Rollout", "Steamroller", "Tackle"],
-    "silver": ["Bulldoze", "Magnitude", "Rock Blast", "Rock Throw", "Self Destruct", "Smack Down", "Stealth Rock"],
+    "silver": ["Bulldoze", "Magnitude", "Rock Blast", "Rock Throw", "Self-Destruct", "Smack Down", "Stealth Rock"],
     "gold": ["Double-Edge", "Earthquake", "Explosion", "Heavy Slam", "Stone Edge"],
     "platinum": ["Iron Defense", "Rock Climb", "Sucker Punch", "Superpower", "Thunder Punch", "Wide Guard"],
     "diamond": []
