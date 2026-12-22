@@ -11,7 +11,7 @@
   "moves": {
     "bronze": ["Acid Spray", "Acid", "Curse", "Growl", "Shell Side Arm", "Tackle", "Withdraw", "Yawn"],
     "silver": ["Amnesia",  "Confusion", "Disable", "Headbutt", "Water Pulse", "Zen Headbutt"],
-    "gold": ["Heal Pulse", "Psych Up", "Psychic", "Rain Dance", "Slack Off, Surf"],
+    "gold": ["Heal Pulse", "Psych Up", "Psychic", "Rain Dance", "Slack Off", "Surf"],
     "platinum": ["Belch", "Expanding Force", "Flamethrower", "Foul Play", "Venoshock"],
     "diamond": []
   }

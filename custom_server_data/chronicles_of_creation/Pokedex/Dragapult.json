@@ -9,9 +9,9 @@
   "insight": "2/5",
   "moves": {
     "bronze": ["Astonish", "Bite", "Infestation", "Quick Attack"],
-    "silver": ["Agility", "Assurance", "Double Hit", "Dragon Breath", "Dance Dance", "Dragon Dart", "Dragon Pulse", "Hex", "Lock-On", "U-Turn"],
+    "silver": ["Agility", "Assurance", "Double Hit", "Dragon Breath", "Dragon Dance", "Dragon Darts", "Dragon Pulse", "Hex", "Lock-On", "U-Turn"],
     "gold": ["Double-Edge", "Dragon Rush", "Last Resort", "Phantom Force", "Sucker Punch", "Take Down"],
-    "platinum": ["Confuse Ray", "Double Team", "Dragon Meteor", "Dragon Tail", "Light Screen", "Reflect", "Substitute"],
+    "platinum": ["Confuse Ray", "Double Team", "Draco Meteor", "Dragon Tail", "Light Screen", "Reflect", "Substitute"],
     "diamond": []
   }
 }

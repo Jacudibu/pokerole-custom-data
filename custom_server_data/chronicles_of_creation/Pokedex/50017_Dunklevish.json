@@ -19,11 +19,11 @@
   "moves": {
     "bronze": ["Rock Tomb", "Water Gun", "Take Down", "Harden"],
     "silver": ["Ancient Power", "Rock Slide", "Slam", "Aqua Jet", "Dive"],
-    "gold": ["Crunch", "Liqudation", "Fishious Rend", "Super Fang"],
+    "gold": ["Crunch", "Liquidation", "Fishious Rend", "Super Fang"],
     "platinum": ["Psychic Fangs", "Whirlpool", "Head Smash"],
     "diamond": [],
     "tm": ["Agility", "Avalanche", "Blizzard", "Body Slam", "Bulldoze", "Earth Power", "Electro Ball", "Hyper Voice", "Iron Tail", "Low Kick", "Mega Kick", "Mega Punch", "Payback", "Rain Dance", "Rock Blast", "Rock Slide", "Rock Tomb", "Round", "Stomping Tantrum", "Stone Edge", "Surf", "Taunt", "Thunder", "Thunder Fang", "Thunder Punch", "Thunder Wave", "Thunderbolt", "Wild Charge"],
-    "egg": ["Meteor Beam", "Mud Bomb", "Night Slash", "Rising Voltage", "Rototiller", "Spies", "Supercell Slam"],
+    "egg": ["Meteor Beam", "Mud Bomb", "Night Slash", "Rising Voltage", "Rototiller", "Spikes", "Supercell Slam"],
     "tutor": []
   }
 }
