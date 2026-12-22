@@ -10,7 +10,7 @@
   "moves": {
     "bronze": ["Charge", "Nuzzle", "Tackle", "Tail Whip"],
     "silver": ["Charm", "Parabolic Charge", "Thunder Shock", "Volt Switch"],
-    "gold": ["Discharge", "Entrainment", "Play Rough", "Rest", "Snore", "Super Fange", "Thunder"],
+    "gold": ["Discharge", "Entrainment", "Play Rough", "Rest", "Snore", "Super Fang", "Thunder"],
     "platinum": ["Dazzling Gleam", "Eerie Impulse", "Iron Tail"],
     "diamond": []
   }

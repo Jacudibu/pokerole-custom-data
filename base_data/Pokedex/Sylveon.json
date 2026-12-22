@@ -8,8 +8,8 @@
   "special": "3/6",
   "insight": "3/7",
   "moves": {
-    "bronze": ["Baton Pass", "Bite", "Charm", "Copycat", "Covet", "Double Edge", "Growl", "Helping Hand", "Tackle", "Take Down", "Tail Whip", "Sand Attack", "Quick Attack"],
-    "silver": ["Baby Doll Eyes", "Disarming Voice", "Draining Kiss", "Light Screen", "Swift"],
+    "bronze": ["Baton Pass", "Bite", "Charm", "Copycat", "Covet", "Double-Edge", "Growl", "Helping Hand", "Tackle", "Take Down", "Tail Whip", "Sand Attack", "Quick Attack"],
+    "silver": ["Baby-Doll Eyes", "Disarming Voice", "Draining Kiss", "Light Screen", "Swift"],
     "gold": ["Last Resort", "Misty Terrain", "Moonblast", "Psych Up", "Skill Swap"],
     "platinum": ["Captivate", "Hyper Voice", "Wish"],
     "diamond": []

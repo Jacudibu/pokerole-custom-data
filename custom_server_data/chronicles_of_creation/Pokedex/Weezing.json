@@ -9,7 +9,7 @@
   "insight": "2/5",
   "moves": {
     "bronze": ["Clear Smog", "Poison Gas", "Smog", "Smokescreen", "Tackle"],
-    "silver": ["Assurance", "Double Hit", "Gyro Ball", "Haze", "Self Destruct", "Sludge", "Sludge Bomb"],
+    "silver": ["Assurance", "Double Hit", "Gyro Ball", "Haze", "Self-Destruct", "Sludge", "Sludge Bomb"],
     "gold": ["Belch", "Destiny Bond", "Explosion", "Memento"],
     "platinum": ["Pain Split", "Psybeam", "Rollout", "Toxic Spikes"],
     "diamond": []

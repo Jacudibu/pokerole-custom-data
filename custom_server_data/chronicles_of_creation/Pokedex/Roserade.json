@@ -9,7 +9,7 @@
   "insight": "3/6",
   "moves": {
     "bronze": ["Absorb", "Grassy Terrain", "Growth", "Poison Sting", "Stun Spore", "Water Sport"],
-    "silver": ["Giga Drain", "Grass Whistle", "Ingrain", "Leech Seed", "Magical Leaf", "Mega Draing", "Petal Dance", "Sweet Scent", "Toxic Spikes", "Venom Drench", "Weather Ball"],
+    "silver": ["Giga Drain", "Grass Whistle", "Ingrain", "Leech Seed", "Magical Leaf", "Mega Drain", "Petal Dance", "Sweet Scent", "Toxic Spikes", "Venom Drench", "Weather Ball"],
     "gold": ["Aromatherapy", "Petal Blizzard", "Synthesis", "Toxic"],
     "platinum": ["Endure", "Extrasensory", "Leaf Storm", "Pin Missile", "Spikes", "Worry Seed"],
     "diamond": []

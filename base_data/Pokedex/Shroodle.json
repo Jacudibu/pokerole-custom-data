@@ -9,7 +9,7 @@
   "insight": "1/3",
   "moves": {
     "bronze": ["Scratch", "Leer", "Acid Spray", "Bite", "Fury Swipes"],
-    "silver": ["Switcheroo", "Poison Fang", "Flatter", "Slash", "U-turn", "Joison Jab", "Taunt", "Substitute"],
+    "silver": ["Switcheroo", "Poison Fang", "Flatter", "Slash", "U-turn", "Poison Jab", "Taunt", "Substitute"],
     "gold": ["Knock Off", "Gunk Shot"],
     "platinum": ["Copycat", "Swagger", "Toxic"],
     "diamond": []

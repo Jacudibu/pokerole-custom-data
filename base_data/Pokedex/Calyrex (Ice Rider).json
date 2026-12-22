@@ -9,7 +9,7 @@
   "special": "2/5",
   "insight": "3/7",
   "moves": {
-    "bronze": ["Avalanche", "Confusion", "Double Kick", "Double Edge", "Glacial Lance", "Growth", "Icicle Crash", "Iron Defense", "Life Dew", "Mega Drain", "Mist", "Pound", "Stomp", "Swords Dance", "Tackle", "Tail Whip", "Take Down", "Taunt", "Thrash", "Torment"],
+    "bronze": ["Avalanche", "Confusion", "Double Kick", "Double-Edge", "Glacial Lance", "Growth", "Icicle Crash", "Iron Defense", "Life Dew", "Mega Drain", "Mist", "Pound", "Stomp", "Swords Dance", "Tackle", "Tail Whip", "Take Down", "Taunt", "Thrash", "Torment"],
     "silver": ["Giga Drain", "Helping Hand", "Psyshock"],
     "gold": ["Energy Ball", "Future Sight", "Grassy Terrain", "Heal Pulse", "Leech Seed", "Psychic", "Psychic Terrain", "Solar Beam"],
     "platinum": ["Heavy Slam", "High Horsepower", "Megahorn"],

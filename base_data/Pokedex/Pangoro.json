@@ -11,7 +11,7 @@
     "bronze": ["Arm Thrust", "Leer", "Tackle", "Work Up"],
     "silver": ["Body Slam", "Bullet Punch", "Circle Throw", "Crunch", "Slash", "Vital Throw"],
     "gold": ["Entrainment", "Night Slash", "Parting Shot", "Taunt"],
-    "platinum": ["Drain Punch", "Focus Punch", "Outrage Punch"],
+    "platinum": ["Drain Punch", "Focus Punch", "Outrage"],
     "diamond": []
   }
 } 

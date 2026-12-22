@@ -11,7 +11,7 @@
     "bronze": ["Amnesia", "Defense Curl", "Lick", "Metronome", "Odor Sleuth", "Snatch", "Tackle", "Yawn"],
     "silver": ["Block", "Body Slam", "Chip Away", "Crunch", "Fling", "Rest", "Rollout", "Screech", "Sleep Talk", "Snore", "Stockpile", "Swallow"],
     "gold": ["Belly Drum", "Giga Impact", "Heavy Slam", "High Horsepower", "Last Resort", "Natural Gift"],
-    "platinum": ["Belch", "Charm", "Gunk Shot", "Outrage", "Self Destruct", "Zen Headbutt"],
+    "platinum": ["Belch", "Charm", "Gunk Shot", "Outrage", "Self-Destruct", "Zen Headbutt"],
     "diamond": []
   }
 }

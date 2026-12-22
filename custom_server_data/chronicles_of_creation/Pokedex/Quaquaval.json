@@ -10,7 +10,7 @@
   "moves": {
     "bronze": ["Double Hit", "Growl", "Pound", "Water Gun", "Wing Attack", "Work Up"],
     "silver": ["Air Slash", "Aqua Cutter", "Aqua Jet", "Focus Energy", "Low Sweep", "Water Pulse"],
-    "gold": ["Acrobatics", "Aqua Step", "Close Combat", "Feather Dance", "Liquidation", "Mega Kick", "Wace Crash"],
+    "gold": ["Acrobatics", "Aqua Step", "Close Combat", "Feather Dance", "Liquidation", "Mega Kick", "Wave Crash"],
     "platinum": ["Detect", "Last Resort", "Rapid Spin", "Roost"],
     "diamond": []
   }

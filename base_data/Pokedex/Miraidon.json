@@ -11,7 +11,7 @@
     "bronze": [],
     "silver": [],
     "gold": [],
-    "platinum": ["Electric Terrain", "Thunder Shock", "Dragon Breath", "Shockwave", "Charge", "Parabolic Charge", "Discharge", "Agility", "Dragon Pulse", "Electro Drift", "Metal Sound", "Mirror Coat", "Outrage", "Thunder", "Overheat", "Hyper Beam"],
+    "platinum": ["Electric Terrain", "Thunder Shock", "Dragon Breath", "Shock Wave", "Charge", "Parabolic Charge", "Discharge", "Agility", "Dragon Pulse", "Electro Drift", "Metal Sound", "Mirror Coat", "Outrage", "Thunder", "Overheat", "Hyper Beam"],
     "diamond": []
   }
 }

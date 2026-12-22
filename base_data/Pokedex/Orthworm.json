@@ -8,7 +8,7 @@
   "special": "2/4",
   "insight": "2/4",
   "moves": {
-    "bronze": ["Tackle", "Wrap", "Harden", "Mud-Slap"],
+    "bronze": ["Tackle", "Wrap", "Harden", "Mud Slap"],
     "silver": ["Smack Down", "Bulldoze", "Iron Head", "Take Down", "Dig", "Sandstorm"],
     "gold": ["Iron Defense", "Iron Tail", "Earthquake", "Shed Tail"],
     "platinum": ["Coil", "Curse", "Metal Burst"],

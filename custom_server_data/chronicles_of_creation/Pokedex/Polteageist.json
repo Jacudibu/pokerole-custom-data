@@ -11,7 +11,7 @@
     "bronze": ["Aromatic Mist", "Astonish", "Mega Drain", "Teatime", "Withdraw"],
     "silver": ["Aromatherapy", "Giga Drain", "Protect", "Shadow Ball", "Sucker Punch"],
     "gold": ["Memento", "Nasty Plot", "Shell Smash", "Strength Sap"],
-    "platinum": ["Foul Play", "Poltergeist", "Self Destruct", "Stored Power", "Substitute", "Trick"],
+    "platinum": ["Foul Play", "Poltergeist", "Self-Destruct", "Stored Power", "Substitute", "Trick"],
     "diamond": []
   }
 }

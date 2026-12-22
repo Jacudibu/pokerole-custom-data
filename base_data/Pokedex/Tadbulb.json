@@ -8,7 +8,7 @@
   "special": "2/4",
   "insight": "1/3",
   "moves": {
-    "bronze": ["Tackle", "Mud-Slap", "Thunder Shock"],
+    "bronze": ["Tackle", "Mud Slap", "Thunder Shock"],
     "silver": ["Water Gun", "Charge", "Spark", "Mud Shot", "Flail", "Discharge", "Weather Ball"],
     "gold": ["Electric Terrain", "Sucker Punch", "Zap Cannon"],
     "platinum": ["Muddy Water", "Parabolic Charge", "Soak"],

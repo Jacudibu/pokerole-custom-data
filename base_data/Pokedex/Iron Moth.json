@@ -10,7 +10,7 @@
   "moves": {
     "bronze": [],
     "silver": [],
-    "gold": ["Gust", "Whirlwind", "Ember", "Acid Spray", "Elect=ic Terrain", "Struggle Bug", "Fire Spin", "Take Down", "Lunge", "Screech", "Discharge", "Sludge Wave", "Fiery Dance", "Metal Sound", "Morning Sun", "Hurricane", "Bug Buzz", "Overheat"],
+    "gold": ["Gust", "Whirlwind", "Ember", "Acid Spray", "Electric Terrain", "Struggle Bug", "Fire Spin", "Take Down", "Lunge", "Screech", "Discharge", "Sludge Wave", "Fiery Dance", "Metal Sound", "Morning Sun", "Hurricane", "Bug Buzz", "Overheat"],
     "platinum": [],
     "diamond": []
   }

@@ -1,0 +1,54 @@
+name: Validate data
+
+on:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  CUSTOM_DATA: ${{ github.workspace }}/data/
+  POKEMON_API: ${{ github.workspace }}/pokeapi/
+  POKEROLE_DATA: ${{ github.workspace }}/Pokerole-Data/
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          path: data
+
+      - uses: actions/checkout@v7
+        with:
+          repository: Jacudibu/pokerole-discord-bot
+          path: bot
+
+      # Same versions as in the CI of the bot
+      - uses: actions/checkout@v7
+        with:
+          repository: PokeAPI/pokeapi
+          ref: 99adaed25522105924015301844bd112bd2e2ea3 # 2025-07-03
+          path: pokeapi
+          sparse-checkout: data/v2/csv
+
+      - uses: actions/checkout@v7
+        with:
+          repository: Pokerole-Software-Development/Pokerole-Data
+          ref: 1f703b1225de439c1c1cfce660f44cf115d61509 # 2024-02-27
+          path: Pokerole-Data
+
+      - uses: dtolnay/rust-toolchain@1.98.0
+
+      - uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: bot
+
+      - name: Build validator
+        working-directory: bot
+        run: cargo build -p game_data --bin validate_data --locked
+
+      - name: Validate
+        run: bot/target/debug/validate_data

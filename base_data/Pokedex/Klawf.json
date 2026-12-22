@@ -10,7 +10,7 @@
   "moves": {
     "bronze": ["Vice Grip", "Rock Throw", "Harden", "Rock Smash"],
     "silver": ["Rock Tomb", "Metal Claw", "Protect", "Rock Blast", "X-Scissor", "Swords Dance"],
-    "gold": ["Flair", "Rock Slide", "High Horsepower", "Iron Defense", "Guillotine"],
+    "gold": ["Flail", "Rock Slide", "High Horsepower", "Iron Defense", "Guillotine"],
     "platinum": ["Crabhammer", "Ancient Power", "Endeavor"],
     "diamond": []
   }

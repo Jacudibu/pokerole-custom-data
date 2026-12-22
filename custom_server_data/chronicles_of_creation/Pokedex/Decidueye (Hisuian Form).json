@@ -10,7 +10,7 @@
   "insight": "3/6",
   "moves": {
     "bronze": ["Astonish", "Growl", "Leaf Storm", "Leafage", "Peck", "Tackle", "Triple Arrows", "U-Turn"],
-    "silver": ["Bulk Up", "Foresight", "Fury Attck", "Pluck", "Razor Leaf", "Shadow Sneak", "Synthesis"],
+    "silver": ["Bulk Up", "Foresight", "Fury Attack", "Pluck", "Razor Leaf", "Shadow Sneak", "Synthesis"],
     "gold": ["Brave Bird", "Feather Dance", "Leaf Blade", "Nasty Plot", "Sucker Punch"],
     "platinum": ["Confuse Ray", "Curse", "Defog", "Grass Pledge", "Haze", "Knock Off"],
     "diamond": []

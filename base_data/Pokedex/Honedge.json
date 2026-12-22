@@ -8,7 +8,7 @@
   "special": "1/3",
   "insight": "1/3",
   "moves": {
-    "bronze": ["Autonomize", "Fury Cutter", "Tackle", "Shadow Sneak"],
+    "bronze": ["Autotomize", "Fury Cutter", "Tackle", "Shadow Sneak"],
     "silver": ["Aerial Ace", "Iron Defense", "Metal Sound",  "Night Slash", "Retaliate", "Slash"],
     "gold": ["Iron Head", "Power Trick", "Swords Dance", "Sacred Sword"],
     "platinum": ["Destiny Bond", "Spite", "Wide Guard"],

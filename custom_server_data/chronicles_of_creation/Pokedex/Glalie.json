@@ -9,7 +9,7 @@
   "insight": "2/5",
   "moves": {
     "bronze": ["Bite", "Double Team", "Leer", "Powder Snow"],
-    "silver": ["Freeze Dry", "Frost Breath", "Headbutt", "Ice Beam", "Ice Fang", "Icy Wind", "Protect"],
+    "silver": ["Freeze-Dry", "Frost Breath", "Headbutt", "Ice Beam", "Ice Fang", "Icy Wind", "Protect"],
     "gold": ["Blizzard", "Crunch", "Hail", "Sheer Cold"],
     "platinum": ["Fake Tears", "Iron Head", "Rollout", "Water Pulse", "Weather Ball"],
     "diamond": []

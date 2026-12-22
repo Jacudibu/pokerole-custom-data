@@ -10,7 +10,7 @@
   "insight": "2/5",
   "moves": {
     "bronze": ["Aromatic Mist", "Clear Smog", "Fairy Wind", "Poison Gas", "Smog", "Smokescreen", "Tackle"],
-    "silver": ["Aromatherapy", "Assurance", "Belch", "Defog", "Double Hit", "Gyro Ball", "Haze", "Self Destruct", "Sludge", "Sludge Bomb", "Toxic"],
+    "silver": ["Aromatherapy", "Assurance", "Belch", "Defog", "Double Hit", "Gyro Ball", "Haze", "Self-Destruct", "Sludge", "Sludge Bomb", "Toxic"],
     "gold": ["Destiny Bond", "Explosion", "Memento", "Misty Terrain", "Strange Steam"],
     "platinum": ["Flamethrower", "Pain Split", "Rollout", "Stockpile", "Swallow", "Toxic Spikes"],
     "diamond": []
